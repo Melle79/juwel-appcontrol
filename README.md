@@ -3,7 +3,7 @@
 [![GitHub Release](https://img.shields.io/github/v/release/Melle79/juwel-appcontrol?style=flat-square)](https://github.com/Melle79/juwel-appcontrol/releases)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE)
 [![Home Assistant Integration](https://img.shields.io/badge/Home%20Assistant-Integration-41BDF5?style=flat-square&logo=homeassistant&logoColor=white)](https://www.home-assistant.io/integrations/)
-[![HACS](https://img.shields.io/badge/HACS-Custom-41BDF5?style=flat-square&logo=homeassistantcommunitystore&logoColor=white)](https://hacs.xyz/)
+[![HACS](https://img.shields.io/badge/HACS-Default-41BDF5?style=flat-square&logo=homeassistantcommunitystore&logoColor=white)](https://hacs.xyz/)
 [![Buy Me A Coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-melle79-FFDD00?style=flat-square&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/melle79)
 
 [![Add repository to HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=Melle79&repository=juwel-appcontrol&category=integration)
@@ -136,9 +136,13 @@ where the specification defines a clear value range, sensors otherwise.
 ## Installation
 
 ### HACS
-1. HACS → ⋮ → **Custom repositories** → add `https://github.com/Melle79/juwel-appcontrol` as **Integration**
-2. Install "Juwel AppControl"
+This integration is **in the HACS default list** — no custom repository needed.
+
+1. HACS → **Integrations** → search for **"Juwel AppControl"**
+2. Install it
 3. Restart Home Assistant
+
+Or use the button above, which opens it straight in your own Home Assistant.
 
 ### Manual
 1. Copy `custom_components/juwel_appcontrol/` into `<config>/custom_components/`
