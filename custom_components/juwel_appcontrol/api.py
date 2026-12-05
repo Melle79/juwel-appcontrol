@@ -131,6 +131,16 @@ class JuwelCloud:
     async def get_settings(self) -> dict[str, Any]:
         return await self._request("GET", "/settings")
 
+    async def get_devices(self) -> list[dict[str, Any]]:
+        """Geräteliste der Cloud (id/cloudDeviceId, name, productId).
+
+        Bei manchen Konten fehlt `cloudDeviceId` in `/settings`, `/device`
+        liefert sie aber. Beobachtet an einem SmartFeed (FW V2.0.1.58).
+        Fehler gehen an den Aufrufer, wie bei `get_presets`.
+        """
+        data = await self._request("GET", "/device")
+        return [d for d in data if isinstance(d, dict)] if isinstance(data, list) else []
+
     async def get_feeder_presets(self) -> list[dict[str, Any]]:
         """Feeding plans (times, amounts, weekdays)."""
         try:
